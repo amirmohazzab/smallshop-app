@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/smallshop-app/static/css/main.beb43d61.css",
-    "main.js": "/smallshop-app/static/js/main.c32f06a3.js",
-    "index.html": "/smallshop-app/index.html",
-    "main.beb43d61.css.map": "/smallshop-app/static/css/main.beb43d61.css.map",
-    "main.c32f06a3.js.map": "/smallshop-app/static/js/main.c32f06a3.js.map"
+    "main.css": "/static/css/main.beb43d61.css",
+    "main.js": "/static/js/main.37d759cf.js",
+    "index.html": "/index.html",
+    "main.beb43d61.css.map": "/static/css/main.beb43d61.css.map",
+    "main.37d759cf.js.map": "/static/js/main.37d759cf.js.map"
   },
   "entrypoints": [
     "static/css/main.beb43d61.css",
-    "static/js/main.c32f06a3.js"
+    "static/js/main.37d759cf.js"
   ]
 }
